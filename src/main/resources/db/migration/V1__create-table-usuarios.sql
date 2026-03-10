@@ -1,0 +1,6 @@
+CREATE TABLE usuarios(
+    id BIGINT PRIMARY KEY,
+    nome VARCHAR(255) NOT NULL,
+    login VARCHAR(100) UNIQUE NOT NULL,
+    senha VARCHAR(255) NOT NULL
+);
